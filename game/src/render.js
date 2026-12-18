@@ -287,7 +287,8 @@ export function drawTable(c, state, ui, t) {
     text(c, `${rankLabel(sel.value)} of ${suitById(sel.suit).name}`, 1102, 518, 20, suitById(sel.suit).color);
     text(c, `cost ${sel.cost} lanterns · base power ${pow.total}`, 1102, 544, 15, CREAM, 'center', 600);
     text(c, pow.parts.map((p) => `${p.label} +${p.n}`).join('  ·  '), 1102, 568, 13.5, 'rgba(246,234,210,.85)', 'center', 600);
-    text(c, `+2 more if ${suitById(sel.suit).name} beats Mira's suit`, 1102, 590, 13, 'rgba(246,234,210,.75)', 'center', 600);
+    text(c, `+2 suit edge if ${suitById(sel.suit).name} beats Mira's suit`, 1102, 590, 13, 'rgba(246,234,210,.75)', 'center', 600);
+    text(c, 'then click a lane — Hearth, Harbour or Grove', 1102, 612, 12.5, 'rgba(246,234,210,.6)', 'center', 600);
   } else {
     text(c, 'CARD FORECAST', 1102, 518, 16, GOLD);
     wrap(c, 'Select a card to see its cost, power breakdown and gift before you commit it to a lane.', 1102, 550, 262, 14, 'rgba(246,234,210,.85)');

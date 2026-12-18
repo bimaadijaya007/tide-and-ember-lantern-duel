@@ -1,4 +1,5 @@
-// Synthesised WebAudio sounds — no audio files, nothing loaded over the network.
+// Synthesised WebAudio sounds for the Lantern Duel — card flips, trick hits,
+// heals and the win/loss chimes. No audio files, nothing loaded over the network.
 let ctx = null, muted = false;
 export const toggleMute = () => (muted = !muted);
 export const isMuted = () => muted;
